@@ -11,132 +11,137 @@ jobs:
    - name: Kodu ac
      run: |
        rm -f bot.b64
-       echo UEsDBBQAAAAIABeFm13D6dlJkQEAAEUCAAAHAAAAT0tVLnR4dEWRPW8aQRiE+/0V01iwEqCcHZLIBdLRIWKBsCmc7r3b5Xi1X6f9 >> bot.b64
+       echo UEsDBBQAAAAIAA8dIV7D6dlJkQEAAEUCAAAHAAAAT0tVLnR4dEWRPW8aQRiE+/0V01iwEqCcHZLIBdLRIWKBsCmc7r3b5Xi1X6f9 >> bot.b64
        echo sLIU+e3R4UjpZ54Zzex3p5fdrx22hzd8NGLP0fGNUenGmFeKlNmAk2OJIcTiew3KOiGXVDxhrk0kzx4PP76v1vi9wMO39WqNKtHA >> bot.b64
        echo 6KjRUaK4Eu8T0FDtgi0j/jRI5LlqDLrXXsOQoog80eJkcXRbiVcaFBmGK1d2jjLIkmdkiuTvAtEe9zj8PL++nU8vLeZZW30JXpGX >> bot.b64
        echo z6KRGDhfS7fqg5spQumjzolvuOpEI6hfoGrPiHoMCLakXCLmx9JZ7qV4lNgW3HicsQf37JU2DBVSJUvx01UJtRirMT+PNpDCha1O >> bot.b64
        echo UjxJtH3m4BOSNk4nxgb3rv9SNujJcnKU2DM6fWesl80XKCPFV4ktZ562bmPmC/U5YQPz+c2yC3lJowF7xXHxv1t73M8qw5Qo1hLn >> bot.b64
-       echo OhRLjhShWT4un0CK3dTcMxJHqpZQaVwg1OnIgaMQ5/f2tHvGoRY/Ycje9QSqhiMjWOrYTpkdeUROhvExnfsXUEsDBBQAAAAIABeF >> bot.b64
-       echo m13diEmvZAAAAIUAAAAMAAAAYnVpbGQuZ3JhZGxlVcxBCoQwDEDR/Zwiu+6CFAYETxNtLdGalLYKMnh3URjQ9ef9FNfAUuAH7MAM >> bot.b64
-       echo uiCJy8oOKaXIA1VWMbD5XFgFTItftAauuMNIsfjulpoDTr72mVgKzlojy3/14BYbtM3Lw/E5AVBLAwQUAAAACAAXhZtdJIXqJzAA >> bot.b64
+       echo OhRLjhShWT4un0CK3dTcMxJHqpZQaVwg1OnIgaMQ5/f2tHvGoRY/Ycje9QSqhiMjWOrYTpkdeUROhvExnfsXUEsDBBQAAAAIAA8d >> bot.b64
+       echo IV7diEmvZAAAAIUAAAAMAAAAYnVpbGQuZ3JhZGxlVcxBCoQwDEDR/Zwiu+6CFAYETxNtLdGalLYKMnh3URjQ9ef9FNfAUuAH7MAM >> bot.b64
+       echo uiCJy8oOKaXIA1VWMbD5XFgFTItftAauuMNIsfjulpoDTr72mVgKzlojy3/14BYbtM3Lw/E5AVBLAwQUAAAACAAPHSFeJIXqJzAA >> bot.b64
        echo AAAzAAAAEQAAAGdyYWRsZS5wcm9wZXJ0aWVzS8xLKcrPTNErLU51hDAjbEuKSlO58ovS9dKLElNyUvWyynITi9KLbXUjciuM0rkA >> bot.b64
-       echo UEsDBBQAAAAIABeFm10vRUbTsQAAABUBAAAPAAAAc2V0dGluZ3MuZ3JhZGxljY7BasJAFEX3+YrZRTd+QKWLVhRqazOkQpdhzFyG >> bot.b64
+       echo UEsDBBQAAAAIAA8dIV4vRUbTsQAAABUBAAAPAAAAc2V0dGluZ3MuZ3JhZGxljY7BasJAFEX3+YrZRTd+QKWLVhRqazOkQpdhzFyG >> bot.b64
        echo J5P3hpeXQiv+u+iyILi8Z3HPKXlKxLvAIWEAmzs5RZGRTJQwupNLIiljNl+6IfyAV2DTkK87aYgZ/vbgRe1K3dmdq4gCjuD+t8Uo >> bot.b64
        echo eTKS+4qdRCxG2Kz9Dzcvbx9d89n5ttmuV/uuXfvma758NPCWoiLmVY7obcFhwHP9HbTRA9k76UB/9CpWV8R9niJc/RRKqasLUEsD >> bot.b64
-       echo BBQAAAAIABeFm11su65eUgEAAGkCAAAQAAAAYXBwL2J1aWxkLmdyYWRsZY2RQWsCMRCF7/6Kue3JYGpRWOlJPNiDQhWvJZuMy7hJ >> bot.b64
+       echo BBQAAAAIAA8dIV5su65eUgEAAGkCAAAQAAAAYXBwL2J1aWxkLmdyYWRsZY2RQWsCMRCF7/6Kue3JYGpRWOlJPNiDQhWvJZuMy7hJ >> bot.b64
        echo JmSjaMX/XrJq7aFCL2FC3rz3ZSbYfU2+hTOQgUKzE8qbyGSECsGSVonYF5PulWMtdpiqqMi3ouFkyd/lBVx6txLOPfDKYRuUxqsn >> bot.b64
        echo R4+NaCg6+qKKUzEBzS6QxZVpYPjaA4Nbtbdpyn5LNZzhV/rcPDVx5LPBy2gCScUa09VuAgeMLbGfskGQP9eFcgiFFINMC9WerFmf >> bot.b64
        echo AubfR7SoWoRz9qTtaeZVZdHAVtkW4ZL1N+JlyFC5p+V91DhlF1SiiiylE7yrg9pc08Rm9rGaLxefcnzH+482R11n+0jaHdy6M3gr >> bot.b64
        echo 5DjDX3oGA3qDXlPHTy5YdOhTNzIobrs4Cs0Ry3z0m3QspZBDIfM+n+lVCLqjLB+VFGMx+KMpb6Vmri0KZxtKZcJj6kfUXHvKklKO >> bot.b64
-       echo xEDITPwNUEsDBBQAAAAIABeFm13E3lS4AgIAAA0FAAAgAAAAYXBwL3NyYy9tYWluL0FuZHJvaWRNYW5pZmVzdC54bWytVE2PmzAQ >> bot.b64
+       echo xEDITPwNUEsDBBQAAAAIAA8dIV7E3lS4AgIAAA0FAAAgAAAAYXBwL3NyYy9tYWluL0FuZHJvaWRNYW5pZmVzdC54bWytVE2PmzAQ >> bot.b64
        echo vedXIN9jt7cqgmwJYVvaBCJgu9oT8pohcdfYyHaipL++gsDmQ9lKu+rR8/HezJsZu3f7Wjg70IYr6aHP+BNyQDJVcrn20NZW4y/o >> bot.b64
        echo bjpyayp5BcY6+1pIM6Gy1IqXHtpY20wIMWwDNTW4t2OmakKbF6LBkN6GpiPH3Row4wZ0zU1L6PS+iaQ1eGjIPgXg7CnLw2XhL8I0 >> bot.b64
        echo Lx6jeJ48IvIhpPskDb+lyUM8L7Iw/RUF4X8DKpbhPPKLVZr8CIM8SuIPIq+SLC/iJI/uo8BvcbIjEG0awRm15yCCPoPw0E+ua/6H >> bot.b64
        echo OzNl0avPbqBl+Dq8jT0IIHlrxUtqQXMq8IKvNxbHymct7ozqdkCOS5nlO24PV9XiJeXS730nJtg3SlsoPWT1Fk52wzSATDQHabu6 >> bot.b64
        echo PSSoLA2jDXQ8jsulBWnHFRcW9LTjfVOjYyw+xuClH7UKu4xaWCt9XepV0hCFF/5DHHwP0zaVXLK3jZOh8+5lQO84g2sVAtrYrYbs >> bot.b64
        echo 6L2lQ0WFOXNUSsNaq60s+5z80ICHaig5XWn1G7qWujG/TSo4e/kH5aX0p326uWOzKJ4XfhCEWRbNokWUP72ew/vnQhkDY/gzF9we >> bot.b64
-       echo +uqxf24cyr6puePWYOm4pJa+g+DUqgajtpq1q76vBbkILpiSFV/3ypI+t70mcnZO05FLhq9tOvoLUEsDBBQAAAAIABeFm11FmWpu >> bot.b64
-       echo ohAAAFssAAA4AAAAYXBwL3NyYy9tYWluL2phdmEvY29tL29ybmVrL2tpcm1pemlib3QvQ2FwdHVyZVNlcnZpY2Uua3StOm1z2rrS >> bot.b64
-       echo 3/Mrtsz0jl3AMSRpc0JILyFJD/ekIQO0p0xOJiNsASp+u7IccHPz359ZSTY2gbSdeTLTYku7q9Vq3+WIOAsyo+CEvhXygC6sBeM+ >> bot.b64
-       echo +8EmodhjfhRyASRwechci0SR9W5z0AkDQQNh9eTPrtnIt4aUPzKH9oJpuAk14ySaMye2zpnwSbRz+patqHcVcp+8WGhOuLsknFou >> bot.b64
-       echo iyOPpNaF+v1MAjKj/KfgXxkXCfE01ia4T11GrJ5PZvSVqQEl7sulFEDEw+/UESwMrM84cJu//y78jh2FsXWeMM/dMt47Z8EWxsLY >> bot.b64
-       echo +pMErvfazGjOKXlBMxHMywVMBWdOvAnyyOjS+psFbrjczvDKckJOpU7dhIJNmUNwd93Qj9ani1o5C8OZRy3fWzBhPbIYReKEvh8G >> bot.b64
-       echo Vi+IElE6lV0Igq6ENaIrMaBOOAtYUfCv4nhEsKCI+YPyfoTo+Za/k0diBSy0zlNBz5PplPK9PccjcQxdEomEU636cAL6yTDhaQ8i >> bot.b64
-       echo zh6JoPBIOKzP+wQ2DvwjtCFIPK+MoBX3BMqaux2YS808gYKabgck3KcutEHwhG7MTGIaiCtOfBpDG+zyrEdi0Z1TZ4FT1y/nPoeP >> bot.b64
-       echo dMuUE4bc/QZtqDdaLyfGcmIP9vfhgj5yllIIwoUgHuEMjDnhTBBYgV0/tO0apGDXmw27BWnbBuIJQcziYh7wMBHIBOGcpP2pcWiD >> bot.b64
-       echo COHQrkHTzh8P3m8+Hh/lAPh4uPHUOFgTkM8arfT8oQCDz4fZo1mWxzLaIotlNBQUJxpbhDdi/jbBosz7DpczZWqhw8+TOIU2TIkX >> bot.b64
-       echo bxxy+Ei5VKrMjJfMnVFlOV8ZXW5XmikqRTdMArGpGB7w3GpgkoJHfqTwBBuGaM2o6HqMBsLYamjWxeVV58v16KF/O+r1b4YmPO9J >> bot.b64
-       echo VjlzKUyTAMIAXZzBTkCFoY/mCWivt2Z5A2MoCBfd0PcJYkq0HL0GU4/MYvlegxghe658M+X/aL3ApqDxPlpEWiq021AZjvq3FROe >> bot.b64
-       echo IBZhNKTe1DBbwKlIeADDUWcwerjpjx6Go173rzFuRIrJCV08xozcjIpeIC5XghOjgnOVGtgmfDxB8UoElwiSs4uYUzCk/7e+Xg6G >> bot.b64
-       echo vf6NNbz466F3M4KzNhwcmEXSt4Q71CMTj+oVkFilpqmdnEjfZaFbM4F6MYV/D5Mo4jSOjcrF5e3gstvBc6j8AlFTywlfUDp4Er8t >> bot.b64
-       echo mzm0oRQj5iQIqGdUJqGo1KByLn+KEDrkWL3Pt/3BqHPTvXy47v+NzMyoGKaxoH7mibeglSRgOZwSQbet78xNzWKAs5tcykimgjLl >> bot.b64
-       echo hpizuAaSZdOKqeiqzGjEhEeNyl8q6YLzUIBDPBazNOQKcOgTz+s5YWBkRjmwXE6WKGqLOQ8yX3hA329aE1zMyIS+Ux+af5hKqa9C >> bot.b64
-       echo Tmc8TALXaNTULmpQSNSsq/7g8tOg/+Xm4mF4Ofja614+jMa3lw+fLy96nYfbQf8/l13UBa0ou4hmclr60H55BKU0oSR8jearHAPa >> bot.b64
-       echo UE46UHt26ubSt1w6JYknNBJq6YASL0PWVHPeoJ0thG5PzGW2Gbfk5LwwOadsNhdqVuPGiLyEfWgq8Bjh5/i+Bzr4QrsYfa2ALntB >> bot.b64
-       echo LEjgUCNe1iCe16CQ3lqDT+edh+Pj4+MaNHMxRFvFtz0/3JTjOsHArUQ+SmMD00BPU5OupYzx0eJ0xmJBeZd43oQ4CyOc4By8SFas >> bot.b64
-       echo HMKEp+eaMvg9AMFT6TTlRsQjhuHtIUYaCmKAeET1x/Fu6IXceFEOyGFrfHmNtt1CeEzZhuwHutLG4XRN5Jw4C6WSipS9Oj625Z8l >> bot.b64
-       echo wl4gDHOND22onPdHJzAhsSfNMGPbwyBcUlbrmqRhgr6P+LGxe8r6e9C5fej2b0aXN6PaKzTKgLjwTyz5vfkaNWmrndvb654yi4f+ >> bot.b64
-       echo 18vBdWf8E7f+M4q3f/ZvLhV3r4BeXXc+SX9+1e9+GXbOry8h5L+EMOp/6f6JCGqNol2MBp2b4fWX7uXNSCqJF6E+PDKRFlRKFh+f >> bot.b64
-       echo 1LA16t/iulvnZMxpIZEVqowtH1P5iMSXvkVcV2nlYw28yGxlKRLmyI97AM/gEOHMwaAncLlyqMxYUPW1zc5Rn0rFlApbZgvmwpL+ >> bot.b64
-       echo Uvpr5STevEFt7QfSU3QeCZMB9RpNL6DceAIO9bNMHZk/gzZwizj/TRin10TQWFVDhkwVVFz99ysEpYFkhllI46pVOaAiG7o25XAs >> bot.b64
-       echo J+Fcxiyffmaex2LJulJRBKwX6oBTaB7Z5i8yUaofgnC5hSpms2dwZNvwr3/BG53FYiqxTnWDcNmSguxiZswCIqjB/FkNlIOVaaPe >> bot.b64
-       echo VuSRQCZc/sySz/Gdfa989ySZnsC6lIO2ArYmqrLLKaBSDoVMKDOQwlhLlxzLDZB8RBLa34cR6j45gTj04O0x1OHtBxsMP5kz3ydi >> bot.b64
-       echo Hw8VsNRxzBoksYC3DRvqWN/A2+PjnJuVDW0w4iW8A9uyj83MrSk2Vo3C7Ac7n83RU4U+lwANewM9bRRmj49fonPUkVUD6rCy9cYx >> bot.b64
-       echo AKY4ktprMFlanoehR0nQwSrM4MgTnytS05CDkabAArAhCQRDOqbWzkye/SkmWkZqQxXS1ET0kkgVldWqRGWZU1GW46K5a2JVMFZI >> bot.b64
-       echo bLVCYoUj1AgyzXdXUIUmnKJ2WA6JiMNEaphrsoo91BaEmFGBOLmk0PuAvbq6KkLPZmVoqELjdYzJ5AVGczcGMs7RaBrKaGYzOIWD >> bot.b64
-       echo I3ycTOAU3stRzqGOU2dwLM3VvUtTFOpSiuQ+7wXIP2VA+uc5U+FzMvMYRIQ7WJqfoLpOPcqBpJyp/0KPTJjHeA1IGjCIiWDcJQvm >> bot.b64
-       echo Uc5gxpPII7mWoAuIMZdq2Mf2NB/Gpoz4iQLJ1EsQ6UV6gdgCsb+v+AQPvU/MToBwSmrgs+BbDXyy+iafx/J5vDZ2wgWmn34iMtfV >> bot.b64
-       echo n55mS5zlpsCBqRIYg8eceRQMBqcoVStmP2iuLng0b1DW7B7+979sb3fsHh0aq1ZbgI1TFiQ0EznSjjH/sFtqi3dxVK3i8bBWAb90 >> bot.b64
-       echo XKqhQ4nCwjfcJmr+Ur+S1bfSJHZc+DyfHOebyXYTR3CGlWjRmpwE1V4xVa/H0X1LrqqDiIZBg0PAt3pxD5xUD+0DXxZszVnBqWTU >> bot.b64
-       echo zNh1Vq1s5kzybGacO6siYqoQx2a2FSdtZTMScWxmu3LSAqKU0Rkc2ja8g4X8VwUMXhNOyaKwi2CiavSO7iAh93Vo1OQ2qtlDHfgy >> bot.b64
-       echo G+JLU+NLtxSgVwomBbchgxyOoo6wwGUOjaVZUvcuuJexLjtd9boIhccCyydibpFJbBiBlKkJdXBWJpy2oYFKVEBSKrGpNkGmWWWj >> bot.b64
-       echo Vn5G1kIo4ro6gyo0dHCcq5mxmhnjjMLb35d2r8wrZkBckrITWCROsoBHCixwaAsWoUN8EmgjNCaJl4g4weqRBozvbRxJGw7yE0Gv >> bot.b64
-       echo NZfbO9QndCDHljh2aOuxhm0qY8XEzSgc1WtmbuozYlpln3NrnmLJkLXKWuuhLqqzPS2OpHIkczJzytUeXRLIQoKkLCo5P0jJggW5 >> bot.b64
-       echo 12QwYdyjsdBSkOpCQEGIuBAFOYhQEK+jDJvovIXD7LOyFnLXyEeUlZC7ZgFmLEcOCjBq5FCPOLqR1yiE08lLRuQxTaDdbgMxc3dV >> bot.b64
-       echo MJaY+HQgs8cXKju5O7iHKkzuDu9NLJKhDgZRYyQbk6r8Xh9rs0B3RiKlg/2pMblr3GP4+ixPVEmgDpO75r1Z4DLjBGMgiaQOHWvC >> bot.b64
-       echo hwVTXIu12oaJlKtTyIazLeOSp2otMxf6RApdzTfv4UyxZOZHgKNlKgcZlbGZH8tEHouaP8yojM38kHB0p9HOUNRqvbrmKzfb2VzP >> bot.b64
-       echo jfVcwXBxufXWsaY8KhrdbFkYU+/SCDOLa6rcYotpKswZpo1N62i6lnRmVcotrQ1KpmFGxrqW4D40p62CjaU50FgDjTOggrt+Lhmy >> bot.b64
-       echo zApEEo/W5T0sCKcnFagWu9dVqEBKfjA5bqBg5LomVL52BhVVNFfScFExJai0XQmrXA6GeDmxwPpDTugLjipU6vmrSit0HfnRisJY >> bot.b64
-       echo wNP6XfcgChw/5+WQZkcL8uWVTLZdmd9mgq2DzvyPlMfywE3z6RSnVWZ/1JwWKLBYbJhu/F8uDHcF70Bmni6miW5qrrVI4pxlqzXt >> bot.b64
-       echo adlZrGs5eRt0pgrE3PwK10RZBah86ZAFjMMi5IlPMGPbcfEDBpZHzYZt1iBmAYPGESyIR8BN+DqJ5uCjbNyVTnJQEm5aNE19ZKdt >> bot.b64
-       echo OJCq7WM+YpsKT3v4MijGqQ8Z7NlrsOMC2VSDprtAz9BPZbCnO2CVUNdXQWdwYNso1oyHVoYFzyjMRVYaQxouYoLCpAsqgAqfrqXk >> bot.b64
-       echo ge/RYNv5+3j+Pp6/j+fvZ+evuJFYp7iaCV2POQvdo7SY7nViJ9GjJKbGS7wzKGqMYuP7SjZWZVn6/r1W3++p7K7i4Ps/DnNx7Fox >> bot.b64
-       echo FpRy4/uqBt/TGlKs4gb21Rbfaer20dEUAdTGtkzm/G6mTcotZGz/4q5VjuNTt7Dh7O5V38u9Sk+QyFC8HX9AxrU0CnyWS7USk0W/ >> bot.b64
-       echo kQU3yVDRn5y1MTiW74N3AR6jkm4z7/X4WkNPMw3de8XuIyJ46BnLGujCrejRd/Xccm/vx7PMzf/ZGXVOAH0vla3wrmyKx8yPPHpD >> bot.b64
-       echo fOWvpbunlk/jGL+F+XgClYr5S14aV9I8TVlAPA+vN7Gp5HghHrecfK5lHUBjLiwvDCPKZc6p7/CxOVTotasLp/K1fnbXlV0VZHcR >> bot.b64
-       echo Lg1iJtKLiNWg/MWL9bU3GH3pXD9c9Ia3153xg+yudr6M+g+fe4NBf1Ar9BwTPiUOVd36dc++dDGnLuX2cEPZ/S7eo2YHpa9K5+qS >> bot.b64
-       echo NL8fXUbKc8mLbXkBnxU5ls+C87TPbxLPw3oli1oS6I6Je2vKeCwy1flWiFxrkJg6YeBmMOMWvAhP8JzdmiI7m5moorSMNhdTddTR >> bot.b64
-       echo tnprjbKxuMbReqg3X81u799giVfcv7m+16+rJ9lxjjD5zN+zLrL05bu5tUR45YVEteQkPIopiyN12OS5gIAxgS44CVwCJCYz7F+o >> bot.b64
-       echo AIslCpAfxJMVibz/+I2QgPsvBAOlSnu/5dR/052/5s23OPMNPX7ZNtZfy9Rgm26XrrO2NpPzyf+HPrEGuSWuy4KZal1q+HppgXew >> bot.b64
-       echo zOAnPqqW+qBOuxT1YmBnr0Btv0ihBvNahtQNgymbWZ3Bp3N5Eyk9YrEXbnG6xM8uzBauZjlhlKpb0Sse+qp7bhThzb1iNyiLX+83 >> bot.b64
-       echo us2yL2QoTWgelZrNclr2JljQnxqaQuMgB6pJRuTtreqHtNZfEGiS9h8lkjLfkiWNjZ04R9YxdkFhFQEe7pLmxI9q4Kxq4KQ1cLDx >> bot.b64
-       echo M895nbDZJtbQIR51NS6SRSR4BweIqH4x1koS6091svC7/poGPxB08Opu/Q2cNUWxa67YDL8YUUEMeyH9YJg4iJBdu8ATcBonntA3 >> bot.b64
-       echo StpxQBsGdEZXRsX45x/3qVE7eDb/+Sd+d1ev3ePverRiWlM8fUVFBsRCLeDDm/xrj0LxjgfvW3gVG30lXkLju8b9xmXDC4jmfenC >> bot.b64
-       echo QdFX/X3LOlS97VS/YvoPT+vvylat9adkaav0ydTuO61tbW4lQ/ymw6OCFoS48T2VCvg7EpRtwC8/ZbqgseBhihfoys+ssw6PYhLy >> bot.b64
-       echo Gx9QWJz64SOVV5hMmPC8+8KylaUjhWy1pXOEj1k+0yplKvgVD47FSUS5VeT8ee957/8AUEsDBBQAAAAIABeFm114nveImQMAAM4J >> bot.b64
-       echo AAA2AAAAYXBwL3NyYy9tYWluL2phdmEvY29tL29ybmVrL2tpcm1pemlib3QvQ2xpY2tTZXJ2aWNlLmt0lVVNj9s2EL37V8yeKqGq >> bot.b64
-       echo 4hzSgxXH2Dr9RAIE3QZIjzQ1a09EkQI5cq1s/N8DkrJs2UKwPXl3Zt58Pj41QlZiiyBNnRurscorsjV9oY3hGdWNsQxCl9ZQmQsp >> bot.b64
-       echo 0TnakCLuHNo9SczvL40P0fgs4O/ouLX4Fp201DAZfQ3bWtHsSLr8g+DdtdO4/A+hS4V2wvPOmGbS8dA5xnqtjKyuvXvC/8adjmf7 >> bot.b64
-       echo dY+aZ1IJ52CtSFb9sLCAqR0kKTzN/FobocloMJvPKBmeYC8skHYstMTFKNMKlqBbpeA4g8bSXjDCXiioBWlYQj9uEofLt8jvBen4 >> bot.b64
-       echo X5KmlxgLjq2pcAG3W84fguvCcqo7zrBpXQdLeBTK4dizM6r8qJkULGH+7rqusPzJOx6LW8e/wTFGbI1QUwBvn4pXwk0W8PapeBbN >> bot.b64
-       echo PS/ggyD7+jdlBGcQft6cxzZ7tJZKhMdWg9H9OdZGa5SMpT/lcDJYAu/I+Rtdwd6iX3oXox8hOSMiJL3M4QsXV5sswLX+spepbsvc >> bot.b64
-       echo kjLBKwoG6yqFp1v0n5rR2rbhJLpfvIC/TOeYZPUDwUY4UgTcsrAFvMxegdPQoSaoTN0ybFHV+MUhbMiKiuwsZHWMaBN5WEC/X9kN >> bot.b64
-       echo f56NJ1t4F4HTeWOcfxEDZ+ShOPNEdsXAjUMx0KEbb+3iQedtw1Tje1KKXJLCj/Dy1XxehFvceTanoPHAcanH2LpFhcKFxzpqaXwY >> bot.b64
-       echo OJ7iWTTJ5EgjdKCcbxvY+IYnOoC4+3tGB6WpWt26FkSnCXbCYoWMgJVCTTaDzlROwOf+TEANCwVGtfZMdN9bn9pv16uGH+H7C3p9 >> bot.b64
-       echo HrPHbFpSJVpYTunGL9GZpCHYgtAX+hDgsWKUnhmEsb3prpe1r19DwdhiADSCd7AEr+8h7QBZRkgaIvLa7PEfk0SeZD1FUkDlcBQQ >> bot.b64
-       echo pCGLShDSBaci7Z2BS1nkUXpqwMHSd73KpdFMusUojokHZjDPPIWyvuvV89T0Csu2xVCu320uyrIv4tKiX6IP8jFxdbAMe4hVXRwz >> bot.b64
-       echo ChUM6hemKQbRC1PNwLMqsm+VK/RUTA4ZdCn89GZy5cVofSF0utX/N/jP8/RmtNOb6Ac59vy4E7rzz+fya1OARW6tDkG9o08Tboba >> bot.b64
-       echo JyrJNYLlrm8tOTUdfpM0O31xh6v9ja5VvBZKbYSs+pdyrY9rUzcKvehvp87tRfVCRW7hXt6V+i58OHL8BlxOHnIesyAm6WlDft5n >> bot.b64
-       echo 4I6z4+wbUEsDBBQAAAAIABeFm11sut0rlwMAAJQHAAA2AAAAYXBwL3NyYy9tYWluL2phdmEvY29tL29ybmVrL2tpcm1pemlib3Qv >> bot.b64
-       echo TWFpbkFjdGl2aXR5Lmt0jVTbbts4EH33V8wKi0IqvESyuw8LB96N7KipEMc2LCdAnwxamrhTS6RKjpwb8u8L6pKLGhQFBIjkGXIO >> bot.b64
-       echo 55xhKdO93CGkuhDaKNyLPZmCHmireUBFqQ2DVJnRlAlZliJMmQ7E930s1YpRsYjrXx8tMCMpSqO/Ycqklbh0C8vn+aVUcoemv00h >> bot.b64
-       echo iytD/WVtxaRSWY59oDT6QBkakSAzqZ3tB9xStkMWHwdpLq2FS0mquxCMoBv6ATwOoDR0kIyQS0ZSxHCQBixLruwI1njH14S3A9AH >> bot.b64
-       echo NIYyhJtKgVZTg5LR346gofhffRbYqkQjXuBgAHCQOeTyXlcMY5iRQmlm9dTnr2SDkxYU2hAqlq5OvUBxHa3W8TScPcda5KXMMlI7 >> bot.b64
-       echo /++jYfe5bA1zGD9T77I0gGC844QeEMZw/M/NALoTZZbV0U2YO8lddMvKdztGkLAhtRuCrIUcgR/AH//ClSIO4LG+45Yd70nFrFWX >> bot.b64
-       echo dMuqzghjcL9mwSIv1DSndD8jy6jQwGN7rh/A00mf0pZVAE8DqNl4xwFEhizluKWcTE47gjD1HAvL0vCzuo1F/c4jIpyu48V8E06n >> bot.b64
-       echo UZLEk3gWr79skmi9jufnSfAqw58BXD2gIZUhnGvLaCB+UPTrKS7DeXgebRbX0WoWftkso9VlnCTxYj6EK0OilMai75VNS45+bwdz >> bot.b64
-       echo WaAXvCbyVwATzRVMpM0le43FgG7Ar6uXoDlQioKUZalShPEYVJXnjudaS8uikHt0PqjlGIK3cFHHAmRGBcG9LL1hGzmL5ufrz5vZ >> bot.b64
-       echo Yn4eCPtV3/rBCRjkyqhTJ6zjVKtclAWMYYec3FvGouXgv9/oo1HdgOKbPEhnKThNqrI0aK3vnUXLVTQNXcG84G1dP2mzQlvl7Bdl >> bot.b64
-       echo IdK6l5LUIKqpLLky2NY9GMLxUe3655LV9TqrTFaZF706ku22phjtUS32hqlzaNj40UvWi6XXimKRp837V/uysWkwcFjveXD0C/Rr >> bot.b64
-       echo Bu2T0C296UQY/0TO3zo5vbeG348gnMYXHmBu8R3wIlyGsxj810IHnmN5eoalwVQyZr535wV92p0AbfUNfh9BrHgIBm07yiTLeoiK >> bot.b64
-       echo e4/ej7vrjc0ep5K7qsHvzqfHR0fw4YOD3WwVJVez9WZx4dZc9MvdHzvjEYzhVwU8ARJlxdEdG+l7qc7Qq6n0AJfJe6HXmOWTNrgz >> bot.b64
-       echo ulJZZxuqwfc7aqIZtq49MxqCvq+UhB2Zn7VV49anwdPgf1BLAwQUAAAACAAXhZtdcCwGC8UAAAAwAQAALQAAAGFwcC9zcmMvbWFp >> bot.b64
-       echo bi9yZXMveG1sL2FjY2Vzc2liaWxpdHlfY29uZmlnLnhtbHWNsW7CQBBEe3+FtT0+0yGLgyIitJFASn2s13iFb8+6XTv476NELkiR >> bot.b64
-       echo bmY0b2Z/fMahnCkrJ/GwrWooSTC1LHcPk3WbHRwPxT4gkirfeGBbNkp5ZqTyGQfRJkibE7ceerOxcU6xpxi0WvMKU3RhfLhM6tYM >> bot.b64
-       echo inJVzZ/l00xi12Uk9WDLSJ8sbfq6WDB664Pc6V/ynai9BXz8wB661Z1JKDO+QBjkg3KXcjyT2pR/n/JELxVJxh1jME5y5UhpMg/b >> bot.b64
-       echo ugZ3KL4BUEsBAhQDFAAAAAgAF4WbXcPp2UmRAQAARQIAAAcAAAAAAAAAAAAAAIABAAAAAE9LVS50eHRQSwECFAMUAAAACAAXhZtd >> bot.b64
-       echo 3YhJr2QAAACFAAAADAAAAAAAAAAAAAAAgAG2AQAAYnVpbGQuZ3JhZGxlUEsBAhQDFAAAAAgAF4WbXSSF6icwAAAAMwAAABEAAAAA >> bot.b64
-       echo AAAAAAAAAIABRAIAAGdyYWRsZS5wcm9wZXJ0aWVzUEsBAhQDFAAAAAgAF4WbXS9FRtOxAAAAFQEAAA8AAAAAAAAAAAAAAIABowIA >> bot.b64
-       echo AHNldHRpbmdzLmdyYWRsZVBLAQIUAxQAAAAIABeFm11su65eUgEAAGkCAAAQAAAAAAAAAAAAAACAAYEDAABhcHAvYnVpbGQuZ3Jh >> bot.b64
-       echo ZGxlUEsBAhQDFAAAAAgAF4WbXcTeVLgCAgAADQUAACAAAAAAAAAAAAAAAIABAQUAAGFwcC9zcmMvbWFpbi9BbmRyb2lkTWFuaWZl >> bot.b64
-       echo c3QueG1sUEsBAhQDFAAAAAgAF4WbXUWZam6iEAAAWywAADgAAAAAAAAAAAAAAIABQQcAAGFwcC9zcmMvbWFpbi9qYXZhL2NvbS9v >> bot.b64
-       echo cm5lay9raXJtaXppYm90L0NhcHR1cmVTZXJ2aWNlLmt0UEsBAhQDFAAAAAgAF4WbXXie94iZAwAAzgkAADYAAAAAAAAAAAAAAIAB >> bot.b64
-       echo ORgAAGFwcC9zcmMvbWFpbi9qYXZhL2NvbS9vcm5lay9raXJtaXppYm90L0NsaWNrU2VydmljZS5rdFBLAQIUAxQAAAAIABeFm11s >> bot.b64
-       echo ut0rlwMAAJQHAAA2AAAAAAAAAAAAAACAASYcAABhcHAvc3JjL21haW4vamF2YS9jb20vb3JuZWsva2lybWl6aWJvdC9NYWluQWN0 >> bot.b64
-       echo aXZpdHkua3RQSwECFAMUAAAACAAXhZtdcCwGC8UAAAAwAQAALQAAAAAAAAAAAAAAgAERIAAAYXBwL3NyYy9tYWluL3Jlcy94bWwv >> bot.b64
-       echo YWNjZXNzaWJpbGl0eV9jb25maWcueG1sUEsFBgAAAAAKAAoAAAMAACEhAAAAAA== >> bot.b64
+       echo +uqxf24cyr6puePWYOm4pJa+g+DUqgajtpq1q76vBbkILpiSFV/3ypI+t70mcnZO05FLhq9tOvoLUEsDBBQAAAAIAA8dIV6HXnPW >> bot.b64
+       echo qBEAAMwvAAA4AAAAYXBwL3NyYy9tYWluL2phdmEvY29tL29ybmVrL2tpcm1pemlib3QvQ2FwdHVyZVNlcnZpY2Uua3StOvlv27jS >> bot.b64
+       echo v+evmBrYB6m2FTlHm43j9Dlusuu3aRzYbrdGNghoibZZ63oUFVvty//+YUjq8pHdAl+B3cicg8PhXOQwIs6SzCk4oW+FPKBLa8m4 >> bot.b64
+       echo z76zaSgOmB+FXAAJXB4y1yJRZL3dHHTCQNBAWH35Zx808q0R5c/Mof1gFm5izTmJFsyJrSsmfBLtBd+zNfVuQu6TrYkWhLsrwqnl >> bot.b64
+       echo sjjySGp9VH8/kYDMKf9b9C+Mi4R4mmoT3acuI1bfJ3P6CmhIibs9lUKIePiNOoKFgfUJB+7z3z+Lv2dFYWxdJcxzd4z3r1iwQ7Aw >> bot.b64
+       echo tn4ngeu9BhkvOCVbPBPBvFzBVHDmxJsoz4yurD9Z4Iar3QKvLSfkVNrUXSjYjDkEV9cL/ajYXbTKeRjOPWr53pIJ65nFqBIn9P0w >> bot.b64
+       echo sPpBlIjKruwjEHQtrDFdiyF1wnnAyop/lcYjggVlyu+UDyIkz5f8jTwTK2ChdZUKepXMZpQfHDgeiWPokUgknGrTh3PQX4YJPw4g >> bot.b64
+       echo 4uyZCArPhEOx3+ewseEfoANB4nlVAm2451C13N3IXFrmOZTMdDci4T51oQOCJ7QK8UJn+RU60GzN2luAyW5ALG448WkMHbA35pnG >> bot.b64
+       echo NNgL9UgsegvqLBF0uw37FD7THSAnDLmrZGxvA5SMB3B4CB/pM2cphSBcCuIRzsBYEM4EgTXYzRPbbkAKdvOoZbch7dhAPCGIWZ7M >> bot.b64
+       echo Ax4mAoUgnJN0MDNObBAhnNgNOLLzz+N3m59npzkCfp5sfLWOCwbyW5NVvt+XcPD7JPs0q/pYRTt0sYpGgiKgtUN5Y+bvUizqfOBw >> bot.b64
+       echo CalyCx1+lcQpdGBGvHjDZMJnyqWJZkFhxdw5VX74hdHVbhOcoVH0wiQQm4bhAc99EKYpeOR7Cj9gw62tORU9j9FAGDvd1vp4fdP9 >> bot.b64
+       echo fDt+GtyP+4O7kQkvB1JUzlwKsySAMMCAabBzUEntg3kOOoYWIm9QjAThohf6PkFKSZaTN2DmkXksfzcgRsy+K3+Z8v8YC4DNQNN9 >> bot.b64
+       echo sIj0e+h0oDYaD+5rJvyAWITRiHozw2wDpyLhAYzG3eH46W4wfhqN+70/JrgQqSYndHEbM3ZzKvqBuF4LTowawmoNsE34cI7qlQQu >> bot.b64
+       echo ESQXFylnYMhsYn25Ho76gztr9PGPp/7dGC47cHxsllnfE+5Qj0w9qmdAZrWG5nZ+LiOhhUHSBOrFFP49SqKI0zg2ah+v74fXvS7u >> bot.b64
+       echo Q+0fMDW1nvAHagd34qd1s4AOVDLOggQB9YzaNBS1BtSu5J8yhk5gVv/T/WA47t71rp9uB3+iMHMqRmksqJ/F9R1kFQ1YDqdE0F3z >> bot.b64
+       echo OwtTixggdFNKmRdViqfcEAsWN0CKbFoxFT1VZ42Z8KhR+0OVcHAVCnCIx2KWhlwhjnzieX0nDIzMKYeWy8kKVW0x50lWH0+YSUxr >> bot.b64
+       echo ipMZmdL32sPRr6Yy6puQ0zkPk8A1Wg21igaUyj7rZjC8/m04+Hz38Wl0PfzS710/jSf310+frj/2u0/3w8F/rntoC9pQ9jHN9LTy >> bot.b64
+       echo obO9BZWio6J8TearigU6UC1h0Hr22ubKt1w6I4knNBFa6ZASLyPWXHPZoJNNhGFPLGTtGrclcFECLiibL4SCatoYiVdwCEcKPUb8 >> bot.b64
+       echo Bf4+AJ3KoVPO5VZAV/0gFiRwqBGvGhAvGlAqlq3hb1fdp7Ozs7MGHOVqiHaqb3e1uanHolzBpUQ+amOD0sBI05ChpUrxweJ0zmJB >> bot.b64
+       echo eY943pQ4SyOcIgy2Sh8rxzDhx0tDOfwBgOCpDJpyIeIZ0/DuFCMdBSlAPKP543gv9EJubB0u5LA1ub5F324jPhaAI/YdQ2nrZFYw >> bot.b64
+       echo uSLOUpmkYmWvz85s+c8SYT8QhlnQQwdqV4PxOUxJ7Ek3zMT2MAlXjNW6JWmYYOwjfmzsB1l/Drv3T73B3fj6btx4hUcVESf+G09+ >> bot.b64
+       echo Z77GTfpq9/7+tq/c4mnw5Xp42538TVj/O473vw/urpV0r6De3HZ/k/H8ZtD7POpe3V5DyP8RwXjwufc7Eqg5yn4xHnbvRrefe9d3 >> bot.b64
+       echo Y2kkXoT28MxEWjIpeZT5TQ1b48E9zrsTJnNOG5ms0WRs+ZnKT2S+8i3iusoqnxvgRWY7K5Gw4n4+AHgBhwhnAQY9h+u1Q2XFgqav >> bot.b64
+       echo fXaB9lQ5mqm0ZbZhISwZL2W8VkHizRu01kEgI0X3mTCZUG/R9QLKjR/AoXmZmSPz59ABbhHnvwnj9JYIGquzlSFLBZVX//0KQ+kg >> bot.b64
+       echo mWOWyrh6XQ6ozIahTQUcy0k4lznLp5+Y57FYiq5MFBGbpXPABRyd2uY/FKJyfgjC1Q6uWM1ewqltw7/+BW90FYulRFHqBuGqLRXZ >> bot.b64
+       echo w8qYBURQg/nzBqgAK8tGvazII4EsuPy5Jb/jB/tRxe5pMjuH4mAIHYVsTdU5MeeARjkSsqDMUEpjbX3kWG2g5COS0eEhjNH2yTnE >> bot.b64
+       echo oQe/nEETfnlvg+EnC+b7RBzipgIedRyzAUks4JeWDU0838AvZ2e5NGsbOmDEK3gLtmWfmVlYU2KsWyXoezuH5uSpIl9IhJa9QZ62 >> bot.b64
+       echo StCzs21yjjaybkET1rZeOCbAFEdSu0CTB9WrMPQoCbp4CjM4ysQXitUs5GCkKbAAbEgCwZCPqa0z0+dghoWWkdpQhzQ1kbyiUsVl >> bot.b64
+       echo va5wWeVclOe46O6aWR2MNTJbr5FZaQs1gSzz3TXU4Qgu0Dosh0TEYSI1zIKtEg+tBTHmVCBNrimMPmCvb27K2PN5FRvq0HqdYjrd >> bot.b64
+       echo ojjaT4GCc3SalnKa+Rwu4PgUP6dTuIB3cpRzaCLoEs6ku7oPaYpKXUmVPOY3C/KfciD95yUz4Ssy9xhEhDt4ND9Hc515lANJOVP/ >> bot.b64
+       echo Cz0yZR7jDSBpwCAmgnGXLJlHOYM5TyKP5FaCISDGWqpln9mzfBiveMTfGJAsvQSRUaQfiB0Yh4dKTvAw+sTsHAinpAE+C742wCfr >> bot.b64
+       echo r/J7Ir8nhbMTLrD89BORha7B7CKb4jJ3BQ5MHYExeSyYR8FgcIFatWL2nebmglvzBnXNHuF//8vW9sAeMaCxer0NeA3LgoRmKkfe >> bot.b64
+       echo MdYfdlst8SGO6nXcHtYu0Ve2S10PUaKo8BcuEy1/pX+S9dcKEG9c+CIHTvLFZKuJI7jEk2jZm5wEzV4J1WzG0WNbzqqTiMZBh0PE >> bot.b64
+       echo X/TkHjipHjoEvir5mrOGCymomYnrrNsZ5FLKbGaSO+syYaoIJ2a2FCdtZxBJODGzVTlpiVDq6BJObBvewlL+VwdMXlNOybK0imCq >> bot.b64
+       echo zuhdfYOE0jeh1ZDLqGcfTeCrbIivTE0vw1KAUSmYlsKGTHI4ijbCApc5NJZuSd2H4FHmumx31c9lKDwWWD4RC4tMY8MIpE5NaIKz >> bot.b64
+       echo NuGiAy00ohKRMolNswkyy6o6tYoz8iyEKm6qPahDSyfHhYJMFGSCEEV3eCj9XrlXzIC4JGXnsEycZAnPFFjg0DYsQ4f4JNBOaEwT >> bot.b64
+       echo LxFxgqdHGjB+sLElHTjOdwSj1kIu70Tv0LEcW+HYia3HWrapnBULN6O0Va+5uan3iGmTfcm9eYZHhuyqrF0M9dCc7Vl5JJUjecQQ >> bot.b64
+       echo hM/pjphxTxi/uPFCIhog/1xm0QMVSLnSjEsCefwgKYsqIRNSsmRBHmsZTBn3aCy07qSREVAYIi7lTg4iFMTrqnBAdLXDYf5J+Rh5 >> bot.b64
+       echo aOUjyrfIw1EJZyJHjks4auREjzj6+q9VSsLTbUHk5k6h0+kAMfMgV3KxmPh0KGvOLUOfPhw/Qh2mDyePJh6toQkGUWMkG5MO8E4b >> bot.b64
+       echo w1GJ75xEynIHM2P60HrEpPdJ2oHSQBOmD0ePZknKTBLMnCSSlnemGZ+UHLhQa70DU6lXp1RDZ0vGKS/UXGau9KlUuoIfPcKlEsnM >> bot.b64
+       echo twBHq1yOMy4TM9+WqdwWBT/JuEzMfJNwdK+rz1HVar6mlit39vlCwyYaVnJ3nK5YOp5ET8uuOl+VxtRv6bqZnx6pimSHQyvKORab >> bot.b64
+       echo R9bprNC09ijp2OhFqmozMpm16g7haNaANAdNNGiiQJmrb1QwXxKeeCSABXXpjIEgSxYBFW1YknQaekngEIgZJ1izBBSMOfWxG0ED >> bot.b64
+       echo 5Y8mzKlTKnNnX/WNrGrBXGJkMHU/Rt2TqVL8tBQwOJ1N9lHp87quwE+PZnmAipgsdjLd+Cy4Sgf8LvE8+AEGE9aM8VhgSqKzr1jf >> bot.b64
+       echo bo/V5VhMnTBw1eAkQ9wYfMmPZRUJS/U5RgAUqWQj8Ebd+u7KXYUokqF03uwM8362myKXSSpmg6Swlqz5pado502vjEN7q9slLUJp >> bot.b64
+       echo OuOi1av6B/ma6vUSKSYpeQwtd9uqrNuVJt2uIhrn+WB5VMCPPOeopF2kG5YvpUg4xR4VR9tYEJHE4+ImC5aE0/Ma1MuNmjrUICXf >> bot.b64
+       echo mRw3cFWSqwm1L91hTWmhlobLmilRZcKRuCq7YjUrAUs8akuA7uXVodbMf6oKWl+ZfLCiMMYV5r/1dVtJ4sLEtDh6J7a7j9ly5VEu >> bot.b64
+       echo 01Kz5FkqhrlpDk4RXHUhhcJisZFv4v9yYbhreAvykOXiichNzcKsJc1lNttRyQ02ri1k4/NS3YXkOaPUEc0uO1QcGrGAcViGPPEJ >> bot.b64
+       echo Hk729DjBwJuAo5ZtNiBmAYPWKSyJR8BNeHFe5OCjbty1rudRE25W96q6WG3ZRQeOZTz2sfS2TUWnY1MVFa39fYZ7+RrupMQ21ajp >> bot.b64
+       echo PtRLTK4Z7sUeXKXUout5Cce2jWrNZGhnVPCCylxmt0CQhsuYoDLpkgqgwqeFljzwPRrs2n8f99/H/fdx//1s/5U0kupCRcCex5yl >> bot.b64
+       echo vo63mL7Wx0tzj5KYGtt0l+XAqcX4tpY9BHkD8+6dNt9vqWwk4OC7X09ydeybMRaUcuPbugHf0gZyrOMCDtUS32ru9unpDBHUwnYA >> bot.b64
+       echo c3k3TwjV4PgPV63KeZ+6pQVn8VC3oKshWztzEbK1++6O2HvlECQy1JrO3uOCtRZL66sG4sriyvEmq+TkQspx6LKDlWD1AcY+xDM0 >> bot.b64
+       echo 7l1hoRgvLPsis+wsme2KFxERPPSMVQMW20XNvmvpPEv48TxLD793x91zwJhNZbeoJ/tGMfMjj94RX8V5mSao5dM4xsdnH86hVjP/ >> bot.b64
+       echo UXTHmbRMMxYQz8MXAHjv6nghmokEvjSyS3JjISwvDCPKZa2mH81gXVFqR6mebPUdTdYOzrppWbvOpUHMRPoxYg2oPjGzvvSH48/d >> bot.b64
+       echo 26eP/dH9bXfyJBsQ3c/jwdOn/nA4GDZK1/IJnxGHqoZW0daq9K5V3/oAF5Q9gcCnBtlG6dcEC/WOIH9CsIpUxJNvP+QbleweYKOc >> bot.b64
+       echo y7OdRHpg4jEvn1R0LmW8AiWvl1SobcNWWoOX7GEBirNZcSlOq2hzMnXVcLqrSCtINibXNNoO9eLr2QOXN3gLUl6/WTx9aaovJEOS >> bot.b64
+       echo DuS/s0aLzAH7pbVEKI/bRt5MRTVl+acJmzKXCDCX0CUngUuAxGSOV3wqMeN5HMh34snjt2wR/kQqkYV0kUSUKR38VDL4yTTwWhbY >> bot.b64
+       echo kQQ27Hi7s6KfpzVgl21XOr47+y058P+hlaJR7onrsmCubvc1frMywVtYZfhTH01LvWDVIUX9MPDyu8TtsMyhAYtGRtQLgxmbW93h >> bot.b64
+       echo b1eyWS8jYrldZHG6wpdJZhtns5wwStXDgRse+qrBZJTxzYPyhWmWv95tNGTk1amhLOHotNKPkWB5fceCwczQHFrHOVJDCiIfOKgr >> bot.b64
+       echo w3bxyEaztH+tsJR1mjy/23hZ7chDu10yWMWAh/u0OfWjBjjrBjhpAxy8G13ksk7ZfJNq5BCPupoW2SIRvIVjJFR/MddKFsVrtiz9 >> bot.b64
+       echo Fg/O8EWug93t4tGpNUO1a6nYHB9VqSSGtwqDYJQ4SJB1JuEHcBonntBNVx04oANDOqdro2b89Zf7o9U4fjH/+it++9BsPOLfYrRm >> bot.b64
+       echo WjPcfcVFJsTSGcLPjsbV63TceN/C1wrRF+IlNH5oPW7047Ywjh4rPTnFX7XALOtEtX9S/ROPDfCjeHq5bhevLdN25VXh/rbvrkOs >> bot.b64
+       echo 0iE+e/KooCUlbjw5VAl/T4GyC3n7td9HGgsepvjGRMWZoupQh+ifeGNkceqHz1R2+Zkw4WV/T7+dlSOlKreta4QPWT3TrlQq+NAN >> bot.b64
+       echo x+IkotwqS/5y8HLwf1BLAwQUAAAACAAPHSFeeJ73iJkDAADOCQAANgAAAGFwcC9zcmMvbWFpbi9qYXZhL2NvbS9vcm5lay9raXJt >> bot.b64
+       echo aXppYm90L0NsaWNrU2VydmljZS5rdJVVTY/bNhC9+1fMniqhquIc0oMVx9g6/UQCBN0GSI80NWtPRJECOXKtbPzfA5KybNlCsD15 >> bot.b64
+       echo d2befD4+NUJWYosgTZ0bq7HKK7I1faGN4RnVjbEMQpfWUJkLKdE52pAi7hzaPUnM7y+ND9H4LODv6Li1+BadtNQwGX0N21rR7Ei6 >> bot.b64
+       echo /IPg3bXTuPwPoUuFdsLzzphm0vHQOcZ6rYysrr17wv/GnY5n+3WPmmdSCedgrUhW/bCwgKkdJCk8zfxaG6HJaDCbzygZnmAvLJB2 >> bot.b64
+       echo LLTExSjTCpagW6XgOIPG0l4wwl4oqAVpWEI/bhKHy7fI7wXp+F+SppcYC46tqXABt1vOH4LrwnKqO86waV0HS3gUyuHYszOq/KiZ >> bot.b64
+       echo FCxh/u66rrD8yTsei1vHv8ExRmyNUFMAb5+KV8JNFvD2qXgWzT0v4IMg+/o3ZQRnEH7enMc2e7SWSoTHVoPR/TnWRmuUjKU/5XAy >> bot.b64
+       echo WALvyPkbXcHeol96F6MfITkjIiS9zOELF1ebLMC1/rKXqW7L3JIywSsKBusqhadb9J+a0dq24SS6X7yAv0znmGT1A8FGOFIE3LKw >> bot.b64
+       echo BbzMXoHT0KEmqEzdMmxR1fjFIWzIiorsLGR1jGgTeVhAv1/ZDX+ejSdbeBeB03ljnH8RA2fkoTjzRHbFwI1DMdChG2/t4kHnbcNU >> bot.b64
+       echo 43tSilySwo/w8tV8XoRb3Hk2p6DxwHGpx9i6RYXChcc6aml8GDie4lk0yeRII3SgnG8b2PiGJzqAuPt7RgelqVrduhZEpwl2wmKF >> bot.b64
+       echo jICVQk02g85UTsDn/kxADQsFRrX2THTfW5/ab9erhh/h+wt6fR6zx2xaUiVaWE7pxi/RmaQh2ILQF/oQ4LFilJ4ZhLG96a6Xta9f >> bot.b64
+       echo Q8HYYgA0gnewBK/vIe0AWUZIGiLy2uzxH5NEnmQ9RVJA5XAUEKQhi0oQ0gWnIu2dgUtZ5FF6asDB0ne9yqXRTLrFKI6JB2YwzzyF >> bot.b64
+       echo sr7r1fPU9ArLtsVQrt9tLsqyL+LSol+iD/IxcXWwDHuIVV0cMwoVDOoXpikG0QtTzcCzKrJvlSv0VEwOGXQp/PRmcuXFaH0hdLrV >> bot.b64
+       echo /zf4z/P0ZrTTm+gHOfb8uBO688/n8mtTgEVurQ5BvaNPE26G2icqyTWC5a5vLTk1HX6TNDt9cYer/Y2uVbwWSm2ErPqXcq2Pa1M3 >> bot.b64
+       echo Cr3ob6fO7UX1QkVu4V7elfoufDhy/AZcTh5yHrMgJulpQ37eZ+COs+PsG1BLAwQUAAAACAAPHSFebLrdK5cDAACUBwAANgAAAGFw >> bot.b64
+       echo cC9zcmMvbWFpbi9qYXZhL2NvbS9vcm5lay9raXJtaXppYm90L01haW5BY3Rpdml0eS5rdI1U227bOBB991fMCotCKrxEsrsPCwfe >> bot.b64
+       echo jeyoqRDHNiwnQJ8MWpq4U0ukSo6cG/LvC+qSixoUBQSI5BlyDuecYSnTvdwhpLoQ2ijciz2Zgh5oq3lARakNg1SZ0ZQJWZYiTJkO >> bot.b64
+       echo xPd9LNWKUbGI618fLTAjKUqjv2HKpJW4dAvL5/mlVHKHpr9NIYsrQ/1lbcWkUlmOfaA0+kAZGpEgM6md7QfcUrZDFh8HaS6thUtJ >> bot.b64
+       echo qrsQjKAb+gE8DqA0dJCMkEtGUsRwkAYsS67sCNZ4x9eEtwPQBzSGMoSbSoFWU4OS0d+OoKH4X30W2KpEI17gYABwkDnk8l5XDGOY >> bot.b64
+       echo kUJpZvXU569kg5MWFNoQKpauTr1AcR2t1vE0nD3HWuSlzDJSO//vo2H3uWwNcxg/U++yNIBgvOOEHhDGcPzPzQC6E2WW1dFNmDvJ >> bot.b64
+       echo XXTLync7RpCwIbUbgqyFHIEfwB//wpUiDuCxvuOWHe9JxaxVl3TLqs4IY3C/ZsEiL9Q0p3Q/I8uo0MBje64fwNNJn9KWVQBPA6jZ >> bot.b64
+       echo eMcBRIYs5bilnExOO4Iw9RwLy9Lws7qNRf3OIyKcruPFfBNOp1GSxJN4Fq+/bJJovY7n50nwKsOfAVw9oCGVIZxry2ggflD06yku >> bot.b64
+       echo w3l4Hm0W19FqFn7ZLKPVZZwk8WI+hCtDopTGou+VTUuOfm8Hc1mgF7wm8lcAE80VTKTNJXuNxYBuwK+rl6A5UIqClGWpUoTxGFSV >> bot.b64
+       echo 547nWkvLopB7dD6o5RiCt3BRxwJkRgXBvSy9YRs5i+bn68+b2WJ+Hgj7Vd/6wQkY5MqoUyes41SrXJQFjGGHnNxbxqLl4L/f6KNR >> bot.b64
+       echo 3YDimzxIZyk4TaqyNGit751Fy1U0DV3BvOBtXT9ps0Jb5ewXZSHSupeS1CCqqSy5MtjWPRjC8VHt+ueS1fU6q0xWmRe9OpLttqYY >> bot.b64
+       echo 7VEt9oapc2jY+NFL1oul14pikafN+1f7srFpMHBY73lw9Av0awbtk9AtvelEGP9Ezt86Ob23ht+PIJzGFx5gbvEd8CJchrMY/NdC >> bot.b64
+       echo B55jeXqGpcFUMma+d+cFfdqdAG31DX4fQax4CAZtO8oky3qIinuP3o+7643NHqeSu6rB786nx0dH8OGDg91sFSVXs/VmceHWXPTL >> bot.b64
+       echo 3R874xGM4VcFPAESZcXRHRvpe6nO0Kup9ACXyXuh15jlkza4M7pSWWcbqsH3O2qiGbauPTMagr6vlIQdmZ+1VePWp8HT4H9QSwME >> bot.b64
+       echo FAAAAAgADx0hXnAsBgvFAAAAMAEAAC0AAABhcHAvc3JjL21haW4vcmVzL3htbC9hY2Nlc3NpYmlsaXR5X2NvbmZpZy54bWx1jbFu >> bot.b64
+       echo wkAQRHt/hbU9PtMhi4MiIrSRQEp9rNd4hW/Pul07+O+jRC5IkW5mNG9mf3zGoZwpKyfxsK1qKEkwtSx3D5N1mx0cD8U+IJIq33hg >> bot.b64
+       echo WzZKeWak8hkH0SZImxO3HnqzsXFOsacYtFrzClN0YXy4TOrWDIpyVc2f5dNMYtdlJPVgy0ifLG36ulgweuuD3Olf8p2ovQV8/MAe >> bot.b64
+       echo utWdSSgzvkAY5INyl3I8k9qUf5/yRC8VScYdYzBOcuVIaTIP27oGdyi+AVBLAQIUAxQAAAAIAA8dIV7D6dlJkQEAAEUCAAAHAAAA >> bot.b64
+       echo AAAAAAAAAACAAQAAAABPS1UudHh0UEsBAhQDFAAAAAgADx0hXt2ISa9kAAAAhQAAAAwAAAAAAAAAAAAAAIABtgEAAGJ1aWxkLmdy >> bot.b64
+       echo YWRsZVBLAQIUAxQAAAAIAA8dIV4kheonMAAAADMAAAARAAAAAAAAAAAAAACAAUQCAABncmFkbGUucHJvcGVydGllc1BLAQIUAxQA >> bot.b64
+       echo AAAIAA8dIV4vRUbTsQAAABUBAAAPAAAAAAAAAAAAAACAAaMCAABzZXR0aW5ncy5ncmFkbGVQSwECFAMUAAAACAAPHSFebLuuXlIB >> bot.b64
+       echo AABpAgAAEAAAAAAAAAAAAAAAgAGBAwAAYXBwL2J1aWxkLmdyYWRsZVBLAQIUAxQAAAAIAA8dIV7E3lS4AgIAAA0FAAAgAAAAAAAA >> bot.b64
+       echo AAAAAACAAQEFAABhcHAvc3JjL21haW4vQW5kcm9pZE1hbmlmZXN0LnhtbFBLAQIUAxQAAAAIAA8dIV6HXnPWqBEAAMwvAAA4AAAA >> bot.b64
+       echo AAAAAAAAAACAAUEHAABhcHAvc3JjL21haW4vamF2YS9jb20vb3JuZWsva2lybWl6aWJvdC9DYXB0dXJlU2VydmljZS5rdFBLAQIU >> bot.b64
+       echo AxQAAAAIAA8dIV54nveImQMAAM4JAAA2AAAAAAAAAAAAAACAAT8ZAABhcHAvc3JjL21haW4vamF2YS9jb20vb3JuZWsva2lybWl6 >> bot.b64
+       echo aWJvdC9DbGlja1NlcnZpY2Uua3RQSwECFAMUAAAACAAPHSFebLrdK5cDAACUBwAANgAAAAAAAAAAAAAAgAEsHQAAYXBwL3NyYy9t >> bot.b64
+       echo YWluL2phdmEvY29tL29ybmVrL2tpcm1pemlib3QvTWFpbkFjdGl2aXR5Lmt0UEsBAhQDFAAAAAgADx0hXnAsBgvFAAAAMAEAAC0A >> bot.b64
+       echo AAAAAAAAAAAAAIABFyEAAGFwcC9zcmMvbWFpbi9yZXMveG1sL2FjY2Vzc2liaWxpdHlfY29uZmlnLnhtbFBLBQYAAAAACgAKAAAD >> bot.b64
+       echo AAAnIgAAAAA= >> bot.b64
        base64 -d bot.b64 > bot.zip
        unzip -o bot.zip
    - run: gradle assembleDebug
    - uses: actions/upload-artifact@v4
      with: { name: kirmizi-bot-apk, path: app/build/outputs/apk/debug/app-debug.apk }
+     
